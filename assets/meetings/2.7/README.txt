@@ -68,3 +68,12 @@ PHOTOS (UPDATE)
 
 COACHING NOTES
   Kept in the coaches' project notes, not in this public repo.
+
+PHOTOS (UPDATE, 15 Nov 2026)
+  Three photos uploaded to Drive Pics on 7 Nov carry camera dates of
+  1 Nov, so they belong to 2.7 and were added to its gallery:
+    03-bench-check-with-a-multimeter.jpg  (IMG_3370, 3:25 PM)
+    04-santa-hats-and-laptops.jpg         (IMG_3371, 3:25 PM)
+    05-planning-in-the-living-room.jpg    (IMG_3373, 4:12 PM)
+  The adult in 03 is a coach; not named. The caption does not claim what
+  was being measured.

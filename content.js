@@ -783,7 +783,7 @@ window.SITE = {
         ]
       },
       {
-        name: "Liam", role: "Electrical / Power Lead",
+        name: "Rebecca", role: "Electrical / Power Lead",
         detail: "Power system, SID, and fuse selection",
         duties: [
           "Designs the power system — the path from the topside supply, through the fuse, to every device.",
@@ -809,7 +809,7 @@ window.SITE = {
         ]
       },
       {
-        name: "Rebecca", role: "Tether Lead",
+        name: "Liam", role: "Tether Lead",
         detail: "The tether, its management, and the strain relief at both ends",
         duties: [
           "Owns the tether build — conductors, waterproofing, penetrators, and strain relief at both ends.",
@@ -909,6 +909,161 @@ window.SITE = {
        entry until every kid in the photos has a release form on file. */
     meetingNotes: [
       {
+        week:  "2.9",
+        date:  "Sunday, November 15, 2026",
+        time:  "3:00 – 5:00 PM",
+        theme: "Read the Rules, Find a Way — A Screw-In End Cap, a Wired-Up Pressure Sensor, and a Name Up for Debate",
+
+        heroPhoto: {
+          src:     "assets/meetings/2.9/00-hero-living-room-work-session.jpg",
+          alt:     "Say Watt Robotics ROV team members working on laptops on a living-room sofa while one teammate stands and shows the group a part.",
+          caption: "A full house for 2.9: CAD, KiCad, and code on the couch while a teammate shows the room a part.",
+          requiresConsent: false
+        },
+
+        recap:
+          "Thirteen of us at 2.9 — Trenton, Maddox, Isaac, Annabelle, Liam, Adrian, Tyler, Rhylan, Evan, " +
+          "Eli, Oliver, Frankie, and Rebecca — from 3:00 to 5:00, our biggest turnout of the fall. The end " +
+          "cap has been the float's stubborn problem: the PVC pipe isn't a perfect circle, and an O-ring " +
+          "needs an even squeeze all the way around to seal. This week mechanical researched O-rings and " +
+          "the alternatives, then went back to the float rules and found another way in. The rules allow " +
+          "a commercial pressure relief valve set at 15 psi or less, and with one in the cap, a screw-in " +
+          "end cap becomes an option. So mechanical started an alternative end cap alongside the O-ring " +
+          "version, built a mock-up in CAD of the holder that will carry the electronics inside the float, " +
+          "and went after two gremlins in the buoyancy engine: slop in the stepper drive and syringe " +
+          "handles that twist. On the manipulator, the wrist housing now has a way to mount. Electrical " +
+          "soldered header pins onto the pressure sensor and spent the afternoon checking code to get the " +
+          "parts on the bench talking to each other, with more work in KiCad. Off the bench, management " +
+          "started T-shirt designs and floated a new team name — “Say Watt-er” — which is officially up " +
+          "for debate, and marketing talked through starting an Instagram account.",
+
+        byNumbers: [
+          { value: "13", label: "students at the session — our biggest turnout of the fall" },
+          { value: "15", label: "psi — the highest setting the rules allow for the float's relief valve" },
+          { value: "2",  label: "end-cap designs in play" },
+          { value: "1",  label: "team name up for debate" }
+        ],
+
+        decisions: [
+          "A screw-in end cap is back on the table: the float rules allow a commercial pressure relief valve set at 15 psi or less, and with one in place a screw-in cap is an option.",
+          "Mechanical is developing an alternative end cap in parallel with the O-ring design instead of betting on one.",
+          "The electronics will ride in a dedicated holder inside the float; a mock-up is in CAD.",
+          "“Say Watt-er” is on the table as the team name — officially up for debate.",
+          "Team T-shirt design has started."
+        ],
+
+        actionItems: [
+          { item: "Continue the CAD prototypes",                                  owner: "Mechanical group", due: "by 2.10" },
+          { item: "Finalize the electronics holder",                              owner: "Mechanical group", due: "by 2.10" },
+          { item: "Finalize the alternative end cap",                             owner: "Mechanical group", due: "by 2.10" },
+          { item: "Finalize the assemblies",                                      owner: "Mechanical group", due: "by 2.10" },
+          { item: "Keep going on the profiler's KiCad schematic and board",       owner: "Electrical group", due: "by 2.10" },
+          { item: "Verify the SD card works",                                     owner: "Software group",   due: "by 2.10" },
+          { item: "Find the login and create the team's Instagram account",       owner: "Marketing",        due: "by 2.10" }
+        ],
+
+        learned: [
+          "Read the rules before you fight the problem. Weeks of O-ring trouble sent the team back to the float rules, and the rules held another answer: a pressure relief valve set at 15 psi or less opens the door to a screw-in end cap.",
+          "Keep a plan B moving. Building the alternative end cap alongside the O-ring version means a dead end on one doesn't stop the float.",
+          "Slop adds up. A little play in the stepper drive, or a syringe handle that twists, means the buoyancy engine doesn't move the volume it thinks it moved — and the float won't sit where the code says it should.",
+          "Know where everything lives before you print. A mock-up of the electronics holder in CAD shows whether the board, the battery, and the wiring actually fit inside the pipe.",
+          "Soldering is step one; talking is the test. Pins on the pressure sensor only matter once every part on the bench can talk to the others — which is what the afternoon was spent proving."
+        ],
+
+        studentOutcomes: [
+          "Researched O-rings and alternative end-cap designs for pipe that isn't perfectly round.",
+          "Read the float rules and identified a pressure relief valve (15 psi or less) as the path to a screw-in end cap.",
+          "Modeled a mock electronics holder and an alternative end cap in CAD.",
+          "Worked on slop in the stepper drive and twisting syringe handles in the buoyancy engine.",
+          "Designed a way to mount the manipulator's wrist housing.",
+          "Soldered header pins onto the pressure sensor and troubleshot communication between bench components.",
+          "Started team T-shirt designs."
+        ],
+
+        nextWeek:
+          "Finalize the electronics holder, the alternative end cap, and the assemblies; keep going in " +
+          "KiCad; prove the SD card works; and get the Instagram account live. MATE has now posted four " +
+          "of the five parts of the 2027 RANGER manual — specs, rules, documentation, and deadlines — with " +
+          "the mission tasks still to come, so the team's plans get their first check against the real " +
+          "rule book.",
+
+        photos: [
+          { src: "assets/meetings/2.9/01-manipulator-v2-in-onshape.jpg", caption: "Manipulator v2 in Onshape: the wrist gear (orange) and housing, with a new way to mount it." },
+          { src: "assets/meetings/2.9/02-sd-card-test-on-the-bench-esp32.jpg", caption: "Getting the parts to talk: an SD-card test sketch going onto the bench ESP32 in the Arduino IDE, with the hand-drawn wiring diagram beside the laptop." },
+          { src: "assets/meetings/2.9/03-testing-at-the-counter.jpg", caption: "Working the breadboard at the counter, with code open on the laptop beside it." },
+          { src: "assets/meetings/2.9/04-soldering-at-the-bench-mat.jpg", caption: "At the soldering mat. Putting header pins on the pressure sensor was one of this week's electrical jobs." },
+          { src: "assets/meetings/2.9/05-sketching-the-end-cap.jpg", caption: "Sketching the pipe and an end cap on graph paper." },
+          { src: "assets/meetings/2.9/06-electronics-holder-in-onshape.jpg", caption: "The electronics holder taking shape in Onshape, inside the team's profiler model." },
+          { src: "assets/meetings/2.9/07-t-shirt-designs.jpg", caption: "T-shirt mock-ups in progress, in the team's red and yellow." }
+        ],
+
+        photoConsentPending: false,
+
+        pdfUrl: "assets/meetings/2.9/meeting-note.pdf"
+      },
+      {
+        week:  "2.8",
+        date:  "Sunday, November 8, 2026",
+        time:  "3:00 – 5:00 PM",
+        theme: "New Seats, a New Look — Two Leads Trade Jobs, the Logo Gets Its Colors, and the End Cap Flips",
+
+        recap:
+          "Six of us at 2.8 — Trenton, Maddox, Liam, Rebecca, Luke, and Tyler — from 3:00 to 5:00. A small " +
+          "group, and a week of quiet but real changes. First, the org chart moved: Liam and Rebecca " +
+          "switched roles, so Liam is now Tether Lead and Rebecca is Electrical Lead. Second, the team " +
+          "started building a brand. Work began on a logo for general use, with a font and two exact " +
+          "colors written down so everything we make can match: Bangers for the type, red #D93732, and " +
+          "yellow #FFF14A. Third, mechanical rethought the profiler's end cap. The PVC pipe isn't a perfect " +
+          "circle, so the next test print flips the O-ring end cap from a male-to-female fit to a " +
+          "female-to-male one. Electrical kept drawing the profiler's schematic, and management updated " +
+          "the profiler parts list, with the Blue Robotics sensors next to go onto it and into the budget.",
+
+        byNumbers: [
+          { value: "6", label: "students at the session" },
+          { value: "2", label: "leads who traded jobs" },
+          { value: "2", label: "brand colors, written down to the hex code" },
+          { value: "1", label: "end cap flipped for a new test print" }
+        ],
+
+        decisions: [
+          "Liam and Rebecca switched roles: Liam is now Tether Lead and Rebecca is Electrical Lead.",
+          "The team's look starts with a written standard: the Bangers font, red #D93732, and yellow #FFF14A.",
+          "The next end-cap test print is female-to-male instead of male-to-female, because the PVC pipe isn't a perfect circle."
+        ],
+
+        actionItems: [
+          { item: "Add the Blue Robotics sensors to the parts list and budget", owner: "Management group", due: "by 2.9" },
+          { item: "Find a good O-ring solution",                                owner: "Mechanical group", due: "by 2.9" },
+          { item: "Work on the profiler PCB and schematic",                     owner: "Electrical group", due: "by 2.9" },
+          { item: "Make more logo prototypes",                                  owner: "Marketing",        due: "by 2.9" },
+          { item: "Set up a team email and create an Instagram account",        owner: "Marketing",        due: "by 2.9" }
+        ],
+
+        learned: [
+          "A company can move people. Two leads trading roles midseason is how a team puts people where they fit — the jobs stay the same; the names on them change.",
+          "A brand is a set of rules. One font and two exact colors, written as hex codes, mean every shirt, slide, and post looks like the same team — and the marketing display the judges see in April starts here.",
+          "Design for the part you have. Real PVC pipe isn't a perfect circle, so the end cap has to work with the pipe the team actually owns, not the one in the drawing.",
+          "Small sessions still move things. Six people, three real decisions."
+        ],
+
+        studentOutcomes: [
+          "Reassigned two lead roles: Tether and Electrical.",
+          "Started a branding guide with a set font and exact color codes.",
+          "Designed a female-to-male O-ring end cap for a test print.",
+          "Continued the profiler's electrical schematic.",
+          "Updated the profiler parts list."
+        ],
+
+        nextWeek:
+          "Find an O-ring solution that seals, keep building the schematic and the board, get the Blue " +
+          "Robotics sensors onto the parts list and into the budget, and keep the logo going — more " +
+          "prototypes, a team email, and an Instagram account.",
+
+        photoConsentPending: false,
+
+        pdfUrl: "assets/meetings/2.8/meeting-note.pdf"
+      },
+      {
         week:  "2.7",
         date:  "Sunday, November 1, 2026",
         time:  "3:00 – 5:00 PM",
@@ -990,7 +1145,10 @@ window.SITE = {
 
         photos: [
           { src: "assets/meetings/2.7/01-manipulator-wrist-gear-cad.jpg", caption: "The manipulator's wrist gearing in CAD: a large ring gear inside the housing, with a servo mounted alongside it." },
-          { src: "assets/meetings/2.7/02-manipulator-wrist-housing-cad.jpg", caption: "The wrist housing in CAD, with the arm running out to the gripper's stacked claws." }
+          { src: "assets/meetings/2.7/02-manipulator-wrist-housing-cad.jpg", caption: "The wrist housing in CAD, with the arm running out to the gripper's stacked claws." },
+          { src: "assets/meetings/2.7/03-bench-check-with-a-multimeter.jpg", caption: "Bench time with a coach and a multimeter while the electrical crew looks on." },
+          { src: "assets/meetings/2.7/04-santa-hats-and-laptops.jpg", caption: "Santa hats in November: laptop work from the couch." },
+          { src: "assets/meetings/2.7/05-planning-in-the-living-room.jpg", caption: "A planning huddle in the living room. The Santa hats stayed on." }
         ],
 
         photoConsentPending: false,
