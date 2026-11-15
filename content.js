@@ -3121,6 +3121,66 @@ window.SITE = {
        hero and gallery for any entry whose releases are not yet on file. */
     meetingNotes: [
       {
+        week:  "1.14",
+        date:  "Sunday, November 15, 2026",
+        theme: "From Idea to App — Planning the Tool That Helps the Land Trust Find Invasive Plants",
+
+        heroPhoto: {
+          src:     "assets/meetings/fll/1.14/00-hero-pixel-art-for-the-app.jpg",
+          alt:     "A Say Watt Robotics FLL builder, seen from behind, drawing a pixel-art character on an iPad in a sprite-painting app.",
+          caption: "Drawing the app's art one pixel at a time. The plan: unlock pictures like this as a player's score goes up.",
+          requiresConsent: false
+        },
+
+        recap:
+          "Today was an app-design day. One of our builders walked the team through how real software " +
+          "teams work: keep every version on GitHub, collect problems as support tickets inside Streamlit " +
+          "(the Python tool the team plans to build with), and start with an MVP — a minimum viable " +
+          "product, the simplest version that does the real job. For this project, that job is clear. The " +
+          "app should help the Land Trust of North Alabama find invasive plants, and its first version has " +
+          "to work with the Bugwood database, the invasive-species records the experts already use. The " +
+          "team talked through three ways a new record could get made — by hand, semi-automatically, or " +
+          "automatically — and planned a loop that fills in a plant's scientific name from its common name. " +
+          "Then out came a printed page of sample records, and arrows went on every column the app will " +
+          "need: the plant's names, whether it was found, the date, the county, and the map coordinates. " +
+          "Three of our builders presented what they had found about how much of Alabama invasive plants " +
+          "cover and what it costs per acre to clear them, and another started drawing the app's art in a " +
+          "pixel-art editor. We're also catching up on photos from two earlier Sundays, October 25 and " +
+          "November 1, when the robot work kept moving at the game table.",
+
+        byNumbers: [
+          { value: "4", label: "steps in the app's first web version — import, map, export, play" },
+          { value: "3", label: "ways to make a new record — by hand, semi-auto, auto" },
+          { value: "1", label: "database the app must work with — Bugwood" },
+          { value: "2", label: "groups to contact next" }
+        ],
+
+        learned: [
+          "Build the smallest thing that works first. An MVP is the simplest version that does the real job — and for this team, the real job means working with the records invasive-plant experts already keep.",
+          "Track every version. GitHub keeps a history of every change, so when something breaks you can see what changed and go back.",
+          "Let the computer do the boring part. A loop that fills in the scientific name from the common name means someone on a trail can type “Chinese privet” and the record still comes out right.",
+          "Plan on paper before you code. Arrows on a printed page of sample data sorted out which columns the app needs before anyone wrote a line.",
+          "The problem has a price tag. Looking at how much land invasive plants cover, and what each acre costs to clear, is a big part of why finding them early matters."
+        ],
+
+        nextWeek:
+          "Homework: figure out how to test the app, then build its first web version in Streamlit — " +
+          "import the data, show it on a map or dashboard, export it as a CSV file, and turn it into a " +
+          "game. The pixel art keeps going, and the team reaches out to Wild Ones of North Alabama and " +
+          "the Extension office.",
+
+        photos: [
+          { src: "assets/meetings/fll/1.14/01-app-planning-sheet.jpg", caption: "The planning sheet: sample invasive-plant records with an arrow on every column the app needs, plus notes on importing and exporting CSV files and showing GPS accuracy as a circle on the map." },
+          { src: "assets/meetings/fll/1.14/02-oct-25-robot-game-table.jpg", caption: "October 25: everyone around the game table for a robot run on the BIOGLOW mat." },
+          { src: "assets/meetings/fll/1.14/03-oct-25-coding-at-the-counter.jpg", caption: "October 25: coding at the kitchen counter, with mission sheets spread out beside the tablet." },
+          { src: "assets/meetings/fll/1.14/04-oct-25-working-session-at-the-counter.jpg", caption: "October 25: a working session at the counter — laptops, a tablet, and printouts." },
+          { src: "assets/meetings/fll/1.14/05-nov-1-programming-the-robot.jpg", caption: "November 1: programming the robot at the game table, with a numbered list of steps on a notepad beside the laptop." },
+          { src: "assets/meetings/fll/1.14/06-nov-1-measuring-on-the-mat.jpg", caption: "November 1: measuring on the mat to set up a robot run." }
+        ],
+
+        photoConsentPending: false
+      },
+      {
         week:  "1.8",
         date:  "Saturday–Sunday, October 3–4, 2026",
         theme: "Out on the Trail — A Morning with the Land Trust of North Alabama, Then Back to the Robot",

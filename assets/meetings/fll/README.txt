@@ -333,9 +333,55 @@ MEETING 1.8 — Saturday–Sunday, October 3–4, 2026 · "Out on the Trail"
   To upgrade: attendance, which trail, and anything Kate told the team about
   how the land trust finds and removes invasives today.
 
-PENDING — no entries yet for Sun 11 Oct and Sun 18 Oct. The Team Notes doc
-  is blank for both; Preston has asked the team lead to fill them in. Re-
-  crawl Drive when they're done.
+MEETING 1.14 — Sunday, November 15, 2026 · "From Idea to App"
+  Written 15 Nov 2026 from a one-page handwritten notes sheet Preston sent
+  (photo, not published: it names students) plus seven photos from
+  Drive > Pics. The Team Notes doc still has nothing after 26 Sept.
+    00-hero-pixel-art-for-the-app.jpg            (IMG_3468, Sun 15 Nov, 3:00 PM)
+    01-app-planning-sheet.jpg                    (IMG_3467, Sun 15 Nov, 2:56 PM)
+    02-oct-25-robot-game-table.jpg               (IMG_3280, Sun 25 Oct, 2:11 PM)
+    03-oct-25-coding-at-the-counter.jpg          (IMG_3281, Sun 25 Oct, 2:43 PM)
+    04-oct-25-working-session-at-the-counter.jpg (IMG_3282, Sun 25 Oct, 2:46 PM)
+    05-nov-1-programming-the-robot.jpg           (IMG_3366, Sun  1 Nov, 2:23 PM)
+    06-nov-1-measuring-on-the-mat.jpg            (IMG_3367, Sun  1 Nov, 2:24 PM)
+
+  NUMBERING — Preston chose 1.14, counting a meeting every Sunday since
+  Oct 4: 1.9 = 11 Oct, 1.10 = 18 Oct, 1.11 = 25 Oct, 1.12 = 1 Nov,
+  1.13 = 8 Nov. Those five are open for backfill.
+
+  DATE — the notes sheet is headed "OCT 15, 2026". Preston said the notes
+  are from today, and both of today's photos match its topics (camera
+  date 15 Nov), so the entry is dated 15 Nov.
+
+  EARLIER PHOTOS — the five Oct 25 / Nov 1 photos were uploaded to Drive
+  on 7 Nov. Preston asked to include them here; captions carry their real
+  dates. If entries 1.11 and 1.12 get written, move them there.
+
+  NAMES — the notes name a student who led the software talk and three who
+  presented research; the entry says "one of our builders" and "three of
+  our builders." 01-app-planning-sheet.jpg: the sample table's "Reporter"
+  column (placeholder names) is blurred. Everything else on the sheet is
+  sample data and the team's handwriting.
+
+  RESEARCH FIGURES WITHHELD — the notes record "19% of AL covered [by]
+  invasive species, most in the south (approx 4 million acres)" and
+  "cost $250–500 per acre to clean up." Neither could be confirmed in a
+  published source (15 Nov check), so the entry describes the topic but
+  publishes no numbers. Sourced alternatives for the team:
+    - Share of Alabama forest inventory plots with at least one nonnative
+      invasive plant: 41.1% (2001–05) -> 54.8% (2013–19). Nepal, Spetich &
+      Fan, Forestry Research (2024), PMC11524246. These are plot shares,
+      not acres.
+    - Chinese privet removal (mulching + herbicide): about $737/acre,
+      Klepac et al. 2007, USDA Forest Service SRS-43 (Georgia).
+    - Georgia's Invasive Plant Control Program cost-share pays $60/acre.
+
+  To upgrade: attendance, what the robot side did today, and who the team
+  is contacting at Wild Ones and the Extension office.
+
+PENDING — no entries for 1.9 (11 Oct), 1.10 (18 Oct), 1.11 (25 Oct),
+  1.12 (1 Nov) or 1.13 (8 Nov). Team Notes is blank after 26 Sept;
+  Preston has asked the team lead to fill it in. Re-crawl Drive then.
 
 FIELD NOTE ON `time`
   Entries 1.5 through 1.8 have no `time` field — none was recorded (1.7's
@@ -363,7 +409,7 @@ HOUSE RULES FOR FLL ENTRIES
     that ever changes.
 
 CONSENT
-  Entries 1.1 and 1.4 through 1.8 are published with photoConsentPending: false — hero and
+  Entries 1.1, 1.4 through 1.8, and 1.14 are published with photoConsentPending: false — hero and
   gallery live. If a release is ever pulled, flip that flag to true in
   content.js and the renderer hides the hero and the gallery on its own
   and shows a short placeholder instead. Adults appear in the hero; the
