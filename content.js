@@ -909,6 +909,79 @@ window.SITE = {
        entry until every kid in the photos has a release form on file. */
     meetingNotes: [
       {
+        week:  "2.10",
+        date:  "Sunday, November 29, 2026",
+        time:  "3:00 – 5:00 PM",
+        theme: "Packing the Float — An Electronics Holder Takes Shape, and the Manipulator Gets Watertight",
+
+        heroPhoto: {
+          src:     "assets/meetings/2.10/00-hero-electronics-holder-cad.jpg",
+          alt:     "CAD view of the Say Watt Robotics profiler's electronics holder sitting inside the float's pipe, with slots for circuit boards and a battery.",
+          caption: "The new electronics holder, inside the pipe in CAD: room for four perfboards and the battery.",
+          requiresConsent: false
+        },
+
+        recap:
+          "Ten of us at 2.10 — Maddox, Liam, Tyler, Evan, Adrian, Frankie, Sam, Rhylan, Trenton, and " +
+          "Luke — from 3:00 to 5:00. Two weeks ago the profiler's electronics holder was a mock-up; this " +
+          "week mechanical turned it into a real design: a frame that slides inside the float's pipe and " +
+          "carries four perfboards and the battery. Electrical started filling one of those boards, " +
+          "soldering the wires for the depth sensor onto a perfboard. The manipulator design got two " +
+          "upgrades: an O-ring groove to keep water out, and a smaller gearbox. And software updated who " +
+          "can work in the team's GitHub repository, then started configuring the stepper motor that " +
+          "drives the buoyancy engine.",
+
+        byNumbers: [
+          { value: "10", label: "students at the session" },
+          { value: "4",  label: "perfboards the new electronics holder carries — plus the battery" },
+          { value: "2",  label: "manipulator upgrades — an O-ring groove and a smaller gearbox" },
+          { value: "1",  label: "sensor getting its first soldered wiring — depth" }
+        ],
+
+        decisions: [
+          "The profiler's electronics will ride in a holder that carries four perfboards and the battery inside the pipe.",
+          "The manipulator design adds an O-ring groove to keep water out and shrinks the gearbox.",
+          "Electronics are moving from breadboards to soldered perfboards, starting with the depth sensor."
+        ],
+
+        actionItems: [
+          { item: "Create a variant of the electronics holder with a mount for the ESP32", owner: "Mechanical group", due: "by 2.11" },
+          { item: "Resume soldering the perfboard",                                       owner: "Electrical group", due: "by 2.11" },
+          { item: "Finish the stepper motor configuration",                               owner: "Software group",   due: "by 2.11" }
+        ],
+
+        learned: [
+          "Give every part a home. A holder that fixes the boards and the battery in place means nothing shifts when the float tilts — and the weight sits where the buoyancy math expects it.",
+          "Every joint is a leak path. Adding an O-ring groove to the manipulator design closes one before the part is ever printed.",
+          "Smaller is easier. A smaller gearbox is less to waterproof and less weight hanging off the end of the arm.",
+          "Perfboard is the bench made permanent. Breadboards are for trying things; soldered connections are what survive being packed into a pipe and sent four meters down.",
+          "Shared code needs a gatekeeper. Setting GitHub permissions decides who can change the code everyone else depends on."
+        ],
+
+        studentOutcomes: [
+          "Designed an electronics holder that carries four perfboards and the battery inside the float.",
+          "Added an O-ring groove and shrank the gearbox in the manipulator design.",
+          "Began soldering the depth sensor's wiring onto a perfboard.",
+          "Updated GitHub permissions for the team's code repository.",
+          "Started configuring the stepper motor that drives the buoyancy engine."
+        ],
+
+        nextWeek:
+          "Mechanical builds a version of the holder with a spot for the ESP32, electrical gets back to " +
+          "soldering the perfboard, and software finishes configuring the stepper motor. MATE has now " +
+          "released the full 2027 RANGER manual, mission tasks included, so every design can be checked " +
+          "against the real rules.",
+
+        photos: [
+          { src: "assets/meetings/2.10/01-manipulator-section-cad.jpg", caption: "A cutaway of the updated manipulator in CAD: the arm runs from the housing out to the gripper's claws." },
+          { src: "assets/meetings/2.10/02-manipulator-gearbox-cad.jpg", caption: "Close-up of the manipulator cutaway, from the updated design with its new O-ring groove." }
+        ],
+
+        photoConsentPending: false,
+
+        pdfUrl: "assets/meetings/2.10/meeting-note.pdf"
+      },
+      {
         week:  "2.9",
         date:  "Sunday, November 15, 2026",
         time:  "3:00 – 5:00 PM",
