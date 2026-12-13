@@ -909,6 +909,156 @@ window.SITE = {
        entry until every kid in the photos has a release form on file. */
     meetingNotes: [
       {
+        week:  "2.12",
+        date:  "Sunday, December 13, 2026",
+        time:  "3:00 – 5:00 PM",
+        theme: "The Float Gets Its Nervous System — A Finished Sensor Board, a Stepper Board in Progress, and an End Cap That Fits",
+
+        heroPhoto: {
+          src:     "assets/meetings/2.12/00-hero-buoyancy-engine-on-the-bench.jpg",
+          alt:     "The Say Watt Robotics profiler's buoyancy engine on a table: syringes held in a 3D-printed frame with a stepper motor below and a lead screw on top, with wires running off the bench.",
+          caption: "The profiler's buoyancy engine on the bench: syringes in a 3D-printed frame, with the stepper motor below and the lead screw on top.",
+          requiresConsent: false
+        },
+
+        recap:
+          "Ten of us at 2.12 — Maddox, Liam, Tyler, Evan, Rebecca, Adrian, Trenton, Sam, Isaac, and Rhylan " +
+          "— from 3:00 to 5:00, and the float's electronics took a big step from breadboard to permanent. " +
+          "Electrical finished the sensor perfboard: the pressure, temperature, and light sensors on one " +
+          "board, with a 12-volt input, a 12-to-5-volt buck converter, and the data lines — SDA and SCL, a " +
+          "OneWire line, and signal pins — running back to the ESP32. The SD card reader still has to go " +
+          "on. Work also started on a second board for the stepper motor: 12 volts in to run the driver " +
+          "and the motor, 3.3-volt logic from the ESP32, and the driver and its coil connections soldered " +
+          "down and wired toward the terminal blocks. On the mechanical side, the end cap has a winner: the " +
+          "team sanded the inside edge of the PVC to guide the cap in and is using the version with a " +
+          "91.5 mm gland and a 6.5 mm gland height. More electronics-holder designs went into CAD, and the " +
+          "battery will get its own holder below the electronics, which avoids problems printing one big " +
+          "part. Software finished troubleshooting the first profiler code and revised it so the next step " +
+          "should be tuning. And last week's ROV design document was shared with the project leads to help " +
+          "each of them think through what their part of the ROV needs to be competitive.",
+
+        byNumbers: [
+          { value: "10",   label: "students at the session" },
+          { value: "3",    label: "sensors on the finished perfboard — pressure, temperature, light" },
+          { value: "91.5", label: "mm gland on the end cap the team chose" },
+          { value: "2",    label: "perfboards — sensors done, stepper motor in progress" }
+        ],
+
+        decisions: [
+          "The profiler uses the end cap with a 91.5 mm gland and a 6.5 mm gland height, with the inside edge of the PVC sanded to guide it in.",
+          "The battery gets its own holder below the electronics holder, to avoid problems with 3D printing.",
+          "The stepper motor gets its own perfboard: 12 V to the driver and motor, 3.3 V logic from the ESP32."
+        ],
+
+        actionItems: [
+          { item: "Look over the new profiler code", owner: "Software group", due: "by 2.13" }
+        ],
+
+        learned: [
+          "One board, many signals. The sensor board shares its power and two kinds of data line — SDA/SCL and a OneWire line — so three sensors need only a handful of wires back to the ESP32.",
+          "Keep power and logic straight. The stepper board runs the motor on 12 volts but talks to the ESP32 at 3.3 volts; mixing those up is how parts get burned out.",
+          "Sometimes the fix is sandpaper. A sanded lead-in on the inside of the pipe helps the end cap and its O-ring slide in without catching.",
+          "Design for the printer. Splitting the battery into its own holder keeps each printed part simple enough to print well.",
+          "Debug first, then tune. With the first profiler code troubleshot, the next job is adjusting numbers instead of hunting bugs."
+        ],
+
+        studentOutcomes: [
+          "Completed the float's sensor perfboard with pressure, temperature, and light sensors and a 12-to-5-volt buck converter.",
+          "Soldered the stepper motor driver and its coil connections onto a second perfboard.",
+          "Sanded a lead-in on the PVC and chose the 91.5 mm gland end cap.",
+          "Designed electronics-holder options in CAD and split the battery into its own holder.",
+          "Finished troubleshooting the first profiler code."
+        ],
+
+        nextWeek:
+          "Wire the SD card reader onto the sensor board, finish the stepper motor board, review the " +
+          "revised profiler code, and start tuning it. On the ROV, the research keeps going in the areas " +
+          "still open: cameras and processing; power, tether, and topside; software; and budget and schedule.",
+
+        photos: [
+          { src: "assets/meetings/2.12/01-electronics-holder-in-onshape.jpg", caption: "An electronics holder design in Onshape, one of this week's round of holder sketches." },
+          { src: "assets/meetings/2.12/02-sensor-perfboard-and-esp32.jpg", caption: "The sensor perfboard wired to the ESP32: pressure, temperature, and light sensors, a 12-to-5-volt buck converter, and the data lines back to the board." }
+        ],
+
+        photoConsentPending: false,
+
+        pdfUrl: "assets/meetings/2.12/meeting-note.pdf"
+      },
+      {
+        week:  "2.11",
+        date:  "Sunday, December 6, 2026",
+        time:  "3:00 – 5:00 PM",
+        theme: "Where Are the Points? — Mapping the 2027 Manual Before Building the ROV",
+
+        recap:
+          "Five of us at 2.11 — Maddox, Liam, Tyler, Evan, and Rebecca — from 3:00 to 5:00. With the full " +
+          "2027 manual out, the focus turned from the float to the ROV itself, and to the question every " +
+          "first-year team has to answer: where are the points, and which ones can we realistically get? " +
+          "Working from a starting-point design document, the team mapped the manual into tiers. “Task 0” " +
+          "is the size and weight spec: 60 points for an ROV under 100 cm total and under 6 kg. After that " +
+          "come three tiers worth about 225 more: mostly software and camera work (90), single-gripper " +
+          "grab-and-carry tasks (55), and precise insertions (about 80). About 50 points of tasks went on " +
+          "the “probably too hard for year one” list. For propulsion, three six-thruster layouts were " +
+          "compared under MATE's 25-amp limit. Six TD1.2 thrusters (about $413) came out ahead of a hybrid " +
+          "with two T200s, which costs about twice as much and buys the pilot only about 45 seconds of " +
+          "extra working time per run, so the vertical mounts will be built to fit T200s later. Staying " +
+          "inside the size and weight limits points to a compact frame, about 38 × 30 × 28 cm and 1.2 kg or " +
+          "less, with HDPE side plates, 3D-printed brackets, and a 3-inch center enclosure, proven first " +
+          "with a full-size cardboard mock-up. For tools, one gripper that closes on 8–28 mm round handles " +
+          "covers about 115 points, with a printed hook and a seedling comb for the rest. Cheap gripper " +
+          "candidates will be tested on a “prop zoo” of practice handles, and those results become the " +
+          "manipulator trade study. On the float, software started on the stepper motor's PID control and " +
+          "the mission sequence.",
+
+        byNumbers: [
+          { value: "5",   label: "students at the session" },
+          { value: "60",  label: "points for hitting the size and weight spec — “Task 0”" },
+          { value: "6",   label: "TD1.2 thrusters, picked over a pricier hybrid" },
+          { value: "115", label: "points (about) within reach of one gripper for 8–28 mm handles" }
+        ],
+
+        decisions: [
+          "The size and weight bonus is a design requirement: under 100 cm total and under 6 kg, with every tool on board.",
+          "Propulsion: six TD1.2 thrusters, with the vertical mounts built to fit T200s for a later upgrade.",
+          "Frame direction: compact, about 38 × 30 × 28 cm and 1.2 kg or less, with HDPE side plates, printed brackets, and a 3-inch center enclosure, proven first in cardboard.",
+          "Tools: one gripper for 8–28 mm round handles, plus a printed hook and a seedling comb, chosen by testing on a “prop zoo” of practice handles.",
+          "About 50 points of tasks are set aside as too hard for a first-year team."
+        ],
+
+        actionItems: [
+          { item: "Research cameras and processing for the ROV",                        owner: "Mechanical group", due: "by 2.12" },
+          { item: "Research power, tether, and topside",                                owner: "Mechanical group", due: "by 2.12" },
+          { item: "Research the ROV software",                                          owner: "Mechanical group", due: "by 2.12" },
+          { item: "Research the budget and schedule",                                   owner: "Mechanical group", due: "by 2.12" },
+          { item: "Proofread the profiler test code so its values match the hardware",  owner: "Software group",   due: "by 2.12" }
+        ],
+
+        learned: [
+          "Find the points before you build. Breaking the manual into tiers shows where a first-year team's time pays off — and 60 points come just from building small and light.",
+          "Small and light is a requirement, not a hope. Every subsystem has to fit inside the 100 cm and 6 kg budget from day one, and anything that sticks out counts toward the size measurement.",
+          "Faster isn't always better value. The pricier thruster mix bought the pilot only about 45 seconds a run. Working time, not top speed, decides how many tasks get done.",
+          "Start from what you're grabbing. Most props share a few handle shapes, so one gripper sized for 8–28 mm round handles covers most of the targeted points.",
+          "Test cheap before buying expensive. A “prop zoo” of practice handles turns gripper choices into timed data — the kind of evidence a trade study needs.",
+          "Cardboard first. A full-size mock-up proves the parts fit before anyone cuts plastic."
+        ],
+
+        studentOutcomes: [
+          "Mapped the 2027 manual's points into tiers and identified a target set for a first-year team.",
+          "Compared three six-thruster layouts against MATE's 25-amp limit.",
+          "Set size and weight targets for the ROV frame.",
+          "Defined a gripper test plan around the props' handle sizes.",
+          "Started the stepper motor PID and mission code for the float."
+        ],
+
+        nextWeek:
+          "Keep the research going in the areas still open — cameras and processing; power, tether, and " +
+          "topside; software; and budget and schedule — and get the float's test code matching its hardware.",
+
+        photoConsentPending: false,
+
+        pdfUrl: "assets/meetings/2.11/meeting-note.pdf"
+      },
+      {
         week:  "2.10",
         date:  "Sunday, November 29, 2026",
         time:  "3:00 – 5:00 PM",
